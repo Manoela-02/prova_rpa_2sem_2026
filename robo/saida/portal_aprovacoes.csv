@@ -1,0 +1,14 @@
+referencia,acao,status,mensagem_alerta,detalhe
+FT-5001,aprovar_fatura,APROVADA,Confirma a aprovacao da fatura FT-5001 no centro de custo CC-100?,CC=CC-100 | Fatura=FT-5001 | Protocolo=PRT-D5DB4539
+FT-5002,aprovar_fatura,APROVADA,Confirma a aprovacao da fatura FT-5002 no centro de custo CC-100?,CC=CC-100 | Fatura=FT-5002 | Protocolo=PRT-07C503FF
+FT-5003,aprovar_fatura,BLOQUEADA,Confirma a aprovacao da fatura FT-5003 no centro de custo CC-100?,CC=CC-100 | Erro: valor acima do limite de alcada do robo
+FT-5004,aprovar_fatura,APROVADA,Confirma a aprovacao da fatura FT-5004 no centro de custo CC-100?,CC=CC-100 | Fatura=FT-5004 | Protocolo=PRT-69212889
+FT-5005,aprovar_fatura,APROVADA,Confirma a aprovacao da fatura FT-5005 no centro de custo CC-100?,CC=CC-100 | Fatura=FT-5005 | Protocolo=PRT-E47E5EE4
+FT-5006,aprovar_fatura,APROVADA,Confirma a aprovacao da fatura FT-5006 no centro de custo CC-100?,CC=CC-100 | Fatura=FT-5006 | Protocolo=PRT-CEA98EF5
+FT-5007,aprovar_fatura,APROVADA,Confirma a aprovacao da fatura FT-5007 no centro de custo CC-100?,CC=CC-100 | Fatura=FT-5007 | Protocolo=PRT-20DD061F
+FT-5008,aprovar_fatura,BLOQUEADA,Confirma a aprovacao da fatura FT-5008 no centro de custo CC-100?,CC=CC-100 | Erro: valor acima do limite de alcada do robo
+FT-5009,aprovar_fatura,APROVADA,Confirma a aprovacao da fatura FT-5009 no centro de custo CC-100?,CC=CC-100 | Fatura=FT-5009 | Protocolo=PRT-6718876B
+FT-5010,aprovar_fatura,APROVADA,Confirma a aprovacao da fatura FT-5010 no centro de custo CC-100?,CC=CC-100 | Fatura=FT-5010 | Protocolo=PRT-452DCD77
+FT-5011,aprovar_fatura,APROVADA,Confirma a aprovacao da fatura FT-5011 no centro de custo CC-100?,CC=CC-100 | Fatura=FT-5011 | Protocolo=PRT-E012F32E
+FT-5012,aprovar_fatura,BLOQUEADA,Confirma a aprovacao da fatura FT-5012 no centro de custo CC-100?,CC=CC-100 | Erro: valor acima do limite de alcada do robo
+FT-5013,aprovar_fatura,APROVADA,Confirma a aprovacao da fatura FT-5013 no centro de custo CC-100?,CC=CC-100 | Fatura=FT-5013 | Protocolo=PRT-07D3C7E6

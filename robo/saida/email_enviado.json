@@ -1,0 +1,6 @@
+{
+  "status": "ENVIADO",
+  "smtp": "localhost:1025",
+  "para": "financeiro@contafacilbpo.local",
+  "assunto": "ContaFacil BPO - Relatório de Processamento RPA"
+}

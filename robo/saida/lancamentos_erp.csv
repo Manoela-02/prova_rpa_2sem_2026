@@ -1,0 +1,13 @@
+id_lancamento,origem,documento,fornecedor,valor_brl,status,http_status,tentativas,detalhe
+NF-2026-0101,faturas,11.222.333/0001-81,Alfa Tecnologia Ltda,1500.00,ERRO,401,1,"{""erro"": ""token ausente ou invalido""}"
+NF-2026-0102,faturas,22.333.444/0001-81,Brilho Servicos de Limpeza ME,2380.75,ERRO,401,1,"{""erro"": ""token ausente ou invalido""}"
+NF-2026-0103,faturas,33.444.555/0001-81,Caminho Certo Logistica SA,18450.00,ERRO,401,1,"{""erro"": ""token ausente ou invalido""}"
+NF-2026-0104,faturas,44.555.666/0001-81,Delta Papelaria e Escritorio Ltda,389.90,ERRO,401,1,"{""erro"": ""token ausente ou invalido""}"
+NF-2026-0105,faturas,55.666.777/0001-81,Eco Marketing Digital Ltda,7200.00,ERRO,401,1,"{""erro"": ""token ausente ou invalido""}"
+NF-2026-0106,faturas,66.777.888/0001-81,Fibra Redes e Telecom Ltda,1199.00,ERRO,401,1,"{""erro"": ""token ausente ou invalido""}"
+NF-2026-0107,faturas,77.888.999/0001-81,Giro Transportes Ltda,4321.09,ERRO,401,1,"{""erro"": ""token ausente ou invalido""}"
+NF-2026-0108,faturas,88.999.000/0001-98,Horizonte Midia Ltda,9999.99,ERRO,401,1,"{""erro"": ""token ausente ou invalido""}"
+NF-2026-0109,faturas,512345678,CloudNorth Inc.,6.52,ERRO,401,1,"{""erro"": ""token ausente ou invalido""}"
+NF-2026-0110,faturas,598765432,Lisboa Design Studio Lda,5018.97,ERRO,401,1,"{""erro"": ""token ausente ou invalido""}"
+NF-2026-0111,faturas,11.222.333/0001-81,Alfa Tecnologia Ltda,640.00,ERRO,401,1,"{""erro"": ""token ausente ou invalido""}"
+NF-2026-0112,faturas,33.444.555/0001-81,Caminho Certo Logistica SA,1234.56,ERRO,401,1,"{""erro"": ""token ausente ou invalido""}"
